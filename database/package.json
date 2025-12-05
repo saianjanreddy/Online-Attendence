@@ -1,0 +1,13 @@
+{
+  "name": "smart-attendance-db",
+  "version": "1.0.0",
+  "scripts": {
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1",
+    "bcrypt": "^5.1.1"
+  }
+}
